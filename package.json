@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "vite": "vite"
+  },
+  "devDependencies": {
+    "vite": "^8.4.0"
+  }
+}
